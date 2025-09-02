@@ -1,0 +1,29 @@
+syntax = "proto3";
+package npl_service;
+
+/**
+    Når vi definerer en protobuf fil kan vi ser for oss at vi modellerer ut både klienten og serveren før vi lager de.
+    Vi lager en skisse, eller kontrakt på, hvordan en server og en klient skal snakke sammen før vi lager den. 
+    Her ser vi at vi først deklarerer en service, som definerer en rpc (remote procedure call) som skal være tilgjengelig for klienten.
+    vi ser at called skal ta imot en embed request, og returnere en embed response.
+    Vi kan se for oss at vi lager en felles interface for klient og server. 
+*/
+
+service EmbeddingService{
+    rpc Embed(EmbedRequest) returns (EmbedResponse);
+}
+
+//Her definerer vi strukturen for requesten
+message EmbedRequest {
+    repeated string texts = 1; 
+    string model = 2;
+    bool normalize = 3;
+}
+
+//her definerer vi strukturen for responsen
+message EmbedResponse {
+    bytes data = 1;
+    repeated int64 shape = 2;
+    string dtype = 3;
+    bool fortran_order = 4;
+}

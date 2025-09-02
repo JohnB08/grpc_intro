@@ -1,0 +1,28 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "http-web-api-server", "http-web-api-server\http-web-api-server.csproj", "{F8B95566-34AC-E794-2F8A-CAFA8E117B39}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{EA0D27AD-1C98-E0FF-D00A-0D2CD2895480}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EA0D27AD-1C98-E0FF-D00A-0D2CD2895480}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EA0D27AD-1C98-E0FF-D00A-0D2CD2895480}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EA0D27AD-1C98-E0FF-D00A-0D2CD2895480}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F8B95566-34AC-E794-2F8A-CAFA8E117B39}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F8B95566-34AC-E794-2F8A-CAFA8E117B39}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F8B95566-34AC-E794-2F8A-CAFA8E117B39}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F8B95566-34AC-E794-2F8A-CAFA8E117B39}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {99573482-FEEF-41DC-B27C-E766DC6C5188}
+	EndGlobalSection
+EndGlobal
